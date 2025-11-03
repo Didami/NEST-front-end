@@ -1,0 +1,56 @@
+name: nest_front_end
+description: "NEST Front-end"
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  auto_size_text: ^3.0.0
+  cupertino_icons: ^1.0.8
+  fl_chart: ^1.1.1
+  flutter:
+    sdk: flutter
+  get_it: ^8.2.0
+  intl: ^0.20.2
+  page_transition: ^2.2.1
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4
+  flutter_test:
+    sdk: flutter
+
+flutter_launcher_icons:
+  android: true
+  image_path_android: "assets/app_icon/Icon.png"
+  ios: true
+  image_path_ios: "assets/app_icon/Icon.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+
+  fonts:
+    - family: Montserrat
+      fonts:
+        - asset: assets/fonts/MontserratExtraLight.ttf
+          weight: 200
+        - asset: assets/fonts/MontserratLight.ttf
+          weight: 300
+        - asset: assets/fonts/MontserratRegular.ttf
+          weight: 400
+        - asset: assets/fonts/MontserratMedium.ttf
+          weight: 500
+        - asset: assets/fonts/MontserratSemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/MontserratBold.ttf
+          weight: 700
+        - asset: assets/fonts/MontserratExtraBold.ttf
+          weight: 800
+        - asset: assets/fonts/MontserratBlack.ttf
+          weight: 900
